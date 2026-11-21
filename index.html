@@ -13,6 +13,9 @@
 <meta property="og:image" content="https://bellsgospel.com/og-image.png">
 <meta property="og:url" content="https://bellsgospel.com/">
 <meta property="og:type" content="website">
+<link rel="alternate" hreflang="en" href="https://bellsgospel.com/">
+<link rel="alternate" hreflang="pt-BR" href="https://bellsgospel.com/pt">
+<link rel="alternate" hreflang="x-default" href="https://bellsgospel.com/">
 <style>
 @font-face{font-family:"Marcellus";src:url(marcellus-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
 @font-face{font-family:"Inter";src:url(inter-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
@@ -25,6 +28,10 @@ a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 header{position:sticky;top:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-bottom:1px solid #e8eeee;z-index:10}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.hdr-right{display:flex;align-items:center}
+.lang{margin-left:28px;font-weight:600;font-size:14px;letter-spacing:.06em}
+.lang a{text-decoration:none;color:var(--teal);padding:4px 8px;border:1px solid #d6e3e4;border-radius:999px}
+.lang span{color:var(--dgold);padding:4px 6px}
 header img{height:54px;display:block}
 nav a{font-weight:600;font-size:15px;text-decoration:none;margin-left:28px;color:var(--deep)}
 nav a:hover{color:var(--teal)}
@@ -85,6 +92,7 @@ footer .line{border-top:1px solid rgba(255,255,255,.12);padding-top:28px}
 <header>
   <div class="wrap">
     <a href="#top" aria-label="Bells Gospel home"><img src="bells-gospel-horizontal-color-transparent.svg" alt="Bells Gospel"></a>
+    <div class="hdr-right">
     <nav>
       <a href="#how">How it works</a>
       <a href="#story">First story</a>
@@ -92,6 +100,8 @@ footer .line{border-top:1px solid rgba(255,255,255,.12);padding-top:28px}
       <a href="#follow">Follow</a>
       <a href="#contact">Contact</a>
     </nav>
+    <div class="lang"><span aria-current="true">EN</span> <a href="/pt" hreflang="pt-BR" lang="pt-BR">PT</a></div>
+    </div>
   </div>
 </header>
 
